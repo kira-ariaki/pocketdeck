@@ -5,7 +5,7 @@ Turns a touch screen into a control surface for a Mac: trackpad, keyboard, short
 | Part | Directory | State |
 |---|---|---|
 | Host (menu bar app, sends the input) | `host/` | used daily on macOS 26 and 27 |
-| Shell for the bottom screen of the AYN Thor running macOS | `thor/`, `apple/` | used daily on one device |
+| Shell for the bottom screen of the AYN Thor running macOS ([thor-macos](https://github.com/kira-ariaki/thor-macos)) | `thor/`, `apple/` | used daily on one device |
 | iPhone app | not published | pairing is hidden in the menu until it is; `PD_PAIRING=1` shows it |
 
 The first public version differs from the build last run on a Thor: the interface was translated, the web client was removed and pairing was hidden. It passes the unit, protocol and package tests on a Mac, and has not been run on a Thor.
