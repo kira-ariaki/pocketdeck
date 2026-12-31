@@ -1,0 +1,185 @@
+{
+ "id": "default",
+ "title": "General",
+ "match": {
+  "bundle_ids": []
+ },
+ "strip": [
+  {
+   "id": "esc",
+   "label": "Esc",
+   "icon": null,
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "esc"
+    ]
+   }
+  },
+  {
+   "id": "tab",
+   "label": "Tab",
+   "icon": null,
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "tab"
+    ]
+   }
+  },
+  {
+   "id": "mc",
+   "label": "Mission",
+   "icon": "app-window",
+   "action": {
+    "type": "system",
+    "op": "mission_control"
+   }
+  },
+  {
+   "id": "desk",
+   "label": "Desktop",
+   "icon": "monitor",
+   "action": {
+    "type": "system",
+    "op": "show_desktop"
+   }
+  },
+  {
+   "id": "vold",
+   "label": "Volume -",
+   "icon": "volume-1",
+   "action": {
+    "type": "system",
+    "op": "volume_down"
+   }
+  },
+  {
+   "id": "volu",
+   "label": "Volume +",
+   "icon": "volume-2",
+   "action": {
+    "type": "system",
+    "op": "volume_up"
+   }
+  },
+  {
+   "id": "play",
+   "label": "Play",
+   "icon": "play",
+   "action": {
+    "type": "system",
+    "op": "play_pause"
+   }
+  }
+ ],
+ "deck": {
+  "cols": 3,
+  "rows": 3,
+  "items": [
+   {
+    "id": "spot",
+    "label": "Search",
+    "icon": "search",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "space"
+     ]
+    }
+   },
+   {
+    "id": "term",
+    "label": "Terminal",
+    "icon": "square-terminal",
+    "action": {
+     "type": "launch",
+     "bundle_id": "com.apple.Terminal"
+    }
+   },
+   {
+    "id": "shot",
+    "label": "Screenshot",
+    "icon": "scan",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "shift",
+      "4"
+     ]
+    }
+   },
+   {
+    "id": "copy",
+    "label": "Copy",
+    "icon": "copy",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "c"
+     ]
+    }
+   },
+   {
+    "id": "paste",
+    "label": "Paste",
+    "icon": "clipboard",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "v"
+     ]
+    }
+   },
+   {
+    "id": "undo",
+    "label": "Undo",
+    "icon": "undo-2",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "z"
+     ]
+    }
+   },
+   {
+    "id": "swin",
+    "label": "Next window",
+    "icon": "app-window",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "`"
+     ]
+    }
+   },
+   {
+    "id": "close",
+    "label": "Close window",
+    "icon": "x",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "w"
+     ]
+    }
+   },
+   {
+    "id": "lock",
+    "label": "Lock",
+    "icon": "lock",
+    "action": {
+     "type": "system",
+     "op": "lock_screen"
+    }
+   }
+  ]
+ }
+}

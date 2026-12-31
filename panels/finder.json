@@ -1,0 +1,188 @@
+{
+ "id": "finder",
+ "title": "Finder",
+ "match": {
+  "bundle_ids": [
+   "com.apple.finder"
+  ]
+ },
+ "strip": [
+  {
+   "id": "back",
+   "label": "Back",
+   "icon": "arrow-left",
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "cmd",
+     "["
+    ]
+   }
+  },
+  {
+   "id": "up",
+   "label": "Up",
+   "icon": "arrow-up",
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "cmd",
+     "up"
+    ]
+   }
+  },
+  {
+   "id": "newwin",
+   "label": "New window",
+   "icon": "plus",
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "cmd",
+     "n"
+    ]
+   }
+  },
+  {
+   "id": "info",
+   "label": "Get info",
+   "icon": "info",
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "cmd",
+     "i"
+    ]
+   }
+  },
+  {
+   "id": "look",
+   "label": "Quick Look",
+   "icon": "eye",
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "space"
+    ]
+   }
+  }
+ ],
+ "deck": {
+  "cols": 3,
+  "rows": 3,
+  "items": [
+   {
+    "id": "dl",
+    "label": "Downloads",
+    "icon": "download",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "opt",
+      "l"
+     ]
+    }
+   },
+   {
+    "id": "home",
+    "label": "Home folder",
+    "icon": "house",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "shift",
+      "h"
+     ]
+    }
+   },
+   {
+    "id": "desk",
+    "label": "Desktop",
+    "icon": "monitor",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "shift",
+      "d"
+     ]
+    }
+   },
+   {
+    "id": "newdir",
+    "label": "New folder",
+    "icon": "folder-plus",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "shift",
+      "n"
+     ]
+    }
+   },
+   {
+    "id": "copy",
+    "label": "Copy",
+    "icon": "copy",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "c"
+     ]
+    }
+   },
+   {
+    "id": "paste",
+    "label": "Paste",
+    "icon": "clipboard",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "v"
+     ]
+    }
+   },
+   {
+    "id": "trash",
+    "label": "Trash",
+    "icon": "trash-2",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "delete"
+     ]
+    }
+   },
+   {
+    "id": "dup",
+    "label": "Duplicate",
+    "icon": "files",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "d"
+     ]
+    }
+   },
+   {
+    "id": "find",
+    "label": "Search",
+    "icon": "search",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "f"
+     ]
+    }
+   }
+  ]
+ }
+}

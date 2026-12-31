@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.build/
+*.p12
+*.key
+*.pem
+.DS_Store
+host/build/
+thor/build/
+__pycache__/
+host/selftest/.ca.crt
+tests/conformance/.ca.crt
+apple/shots/

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key><string>me.ariaki.pocketdeck.host</string>
+	<key>ProgramArguments</key>
+	<array><string>/Library/PocketDeck/PocketDeck.app/Contents/MacOS/PocketDeck</string></array>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>PD_LAN</key><string>0</string>
+		<key>PD_NO_RTC</key><string>1</string>
+		<key>PD_PAD</key><string>1</string>
+		<key>PD_AYN_KEY</key><string>1</string>
+	</dict>
+	<key>AssociatedBundleIdentifiers</key><string>me.ariaki.pocketdeck</string>
+	<key>RunAtLoad</key><true/>
+	<key>KeepAlive</key>
+	<dict><key>SuccessfulExit</key><false/></dict>
+	<key>ThrottleInterval</key><integer>10</integer>
+	<key>Umask</key><integer>63</integer>
+	<key>LimitLoadToSessionType</key><string>Aqua</string>
+	<key>ProcessType</key><string>Interactive</string>
+</dict>
+</plist>

@@ -1,0 +1,187 @@
+{
+ "id": "code",
+ "title": "Code",
+ "match": {
+  "bundle_ids": [
+   "com.microsoft.VSCode",
+   "com.todesktop.230313mzl4w4u92",
+   "dev.zed.Zed",
+   "com.apple.dt.Xcode"
+  ]
+ },
+ "strip": [
+  {
+   "id": "esc",
+   "label": "Esc",
+   "icon": null,
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "esc"
+    ]
+   }
+  },
+  {
+   "id": "tab",
+   "label": "Tab",
+   "icon": null,
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "tab"
+    ]
+   }
+  },
+  {
+   "id": "palette",
+   "label": "Commands",
+   "icon": "command",
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "cmd",
+     "shift",
+     "p"
+    ]
+   }
+  },
+  {
+   "id": "quick",
+   "label": "Go to file",
+   "icon": "file-search",
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "cmd",
+     "p"
+    ]
+   }
+  },
+  {
+   "id": "save",
+   "label": "Save",
+   "icon": "save",
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "cmd",
+     "s"
+    ]
+   }
+  }
+ ],
+ "deck": {
+  "cols": 3,
+  "rows": 3,
+  "items": [
+   {
+    "id": "search",
+    "label": "Search all",
+    "icon": "search",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "shift",
+      "f"
+     ]
+    }
+   },
+   {
+    "id": "term",
+    "label": "Terminal",
+    "icon": "square-terminal",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "ctrl",
+      "`"
+     ]
+    }
+   },
+   {
+    "id": "run",
+    "label": "Run",
+    "icon": "play",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "f5"
+     ]
+    }
+   },
+   {
+    "id": "git",
+    "label": "Git",
+    "icon": "git-branch",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "ctrl",
+      "shift",
+      "g"
+     ]
+    }
+   },
+   {
+    "id": "comment",
+    "label": "Comment",
+    "icon": "message-square",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "/"
+     ]
+    }
+   },
+   {
+    "id": "def",
+    "label": "Definition",
+    "icon": "arrow-right-to-line",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "f12"
+     ]
+    }
+   },
+   {
+    "id": "back",
+    "label": "Back",
+    "icon": "arrow-left",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "ctrl",
+      "-"
+     ]
+    }
+   },
+   {
+    "id": "side",
+    "label": "Sidebar",
+    "icon": "panel-left",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "b"
+     ]
+    }
+   },
+   {
+    "id": "undo",
+    "label": "Undo",
+    "icon": "undo-2",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "z"
+     ]
+    }
+   }
+  ]
+ }
+}

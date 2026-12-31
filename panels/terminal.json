@@ -1,0 +1,184 @@
+{
+ "id": "terminal",
+ "title": "Terminal",
+ "match": {
+  "bundle_ids": [
+   "com.apple.Terminal",
+   "com.googlecode.iterm2",
+   "com.mitchellh.ghostty",
+   "dev.warp.Warp-Stable"
+  ]
+ },
+ "strip": [
+  {
+   "id": "esc",
+   "label": "Esc",
+   "icon": null,
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "esc"
+    ]
+   }
+  },
+  {
+   "id": "tab",
+   "label": "Tab",
+   "icon": null,
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "tab"
+    ]
+   }
+  },
+  {
+   "id": "ctrlc",
+   "label": "⌃C",
+   "icon": null,
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "ctrl",
+     "c"
+    ]
+   }
+  },
+  {
+   "id": "hist",
+   "label": "Last cmd",
+   "icon": "arrow-up",
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "up"
+    ]
+   }
+  },
+  {
+   "id": "enter",
+   "label": "Return",
+   "icon": "corner-down-left",
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "enter"
+    ]
+   }
+  }
+ ],
+ "deck": {
+  "cols": 3,
+  "rows": 3,
+  "items": [
+   {
+    "id": "newtab",
+    "label": "New tab",
+    "icon": "plus",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "t"
+     ]
+    }
+   },
+   {
+    "id": "clear",
+    "label": "Clear",
+    "icon": "eraser",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "k"
+     ]
+    }
+   },
+   {
+    "id": "find",
+    "label": "Find",
+    "icon": "search",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "f"
+     ]
+    }
+   },
+   {
+    "id": "ctrld",
+    "label": "⌃D",
+    "icon": null,
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "ctrl",
+      "d"
+     ]
+    }
+   },
+   {
+    "id": "ctrlr",
+    "label": "History",
+    "icon": "history",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "ctrl",
+      "r"
+     ]
+    }
+   },
+   {
+    "id": "ctrlz",
+    "label": "⌃Z",
+    "icon": null,
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "ctrl",
+      "z"
+     ]
+    }
+   },
+   {
+    "id": "copy",
+    "label": "Copy",
+    "icon": "copy",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "c"
+     ]
+    }
+   },
+   {
+    "id": "paste",
+    "label": "Paste",
+    "icon": "clipboard",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "v"
+     ]
+    }
+   },
+   {
+    "id": "close",
+    "label": "Close tab",
+    "icon": "x",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "w"
+     ]
+    }
+   }
+  ]
+ }
+}

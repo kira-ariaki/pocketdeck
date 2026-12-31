@@ -1,0 +1,24 @@
+PocketDeck
+
+Parts of the hardware monitor, the volume control and the keyboard helpers come from two projects licensed
+BSD-2-Clause-Patent. The licence text with its copyright notices is in LICENSES/BSD-2-Clause-Patent.txt.
+
+ThorControl (AYN Thor board repository, thor-control), commit d2b7c6b
+Copyright (c) 2026, UniXNU contributors. All rights reserved.
+
+OPPO-Pad-Mini-macOS-Release by GuangYiDing and contributors, commit ee6cb56, tools/tablet/OPDTouchControl
+https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release
+Copyright (c) 2026, OPPO Pad Mini (OPD2515) Native macOS Port contributors. All rights reserved.
+
+Unmodified:
+- host/Sources/CThorTelemetry/include/ThorTelemetry.h
+  package/ThorTelemetry.h of the AYN Thor board repository, commit 999a113
+  SHA-256 cb73772c32ff8b385795e2f6a0fbbf4d2d3442332c9262993b18bc28d033c12a
+
+Changed (each file says so in its header):
+- host/Sources/PocketDeckCore/Monitor.swift, from Sources/Thor/ThorTelemetryProvider.swift and ThorCore.swift
+- host/Sources/PocketDeckCore/OutputVolume.swift, from ThorVolume in Sources/Thor/ThorSystem.swift
+- host/Tests/PocketDeckCoreTests/MonitorTests.swift, from Tests/telemetry_decode_test.swift
+- host/Sources/PocketDeckCore/KeyboardWatch.swift, from Keyboard/OPDFocusMonitor.swift and Keyboard/OPDInputSourceManager.swift
+  (upstream, as modified in ThorControl)
+- apple/Sources/DeckUI/MonitorView.swift, from Sources/Thor/ThorMonitorView.swift (labels, thresholds, card contents)

@@ -1,0 +1,192 @@
+{
+ "id": "browser",
+ "title": "Browser",
+ "match": {
+  "bundle_ids": [
+   "com.apple.Safari",
+   "com.google.Chrome",
+   "company.thebrowser.Browser",
+   "org.mozilla.firefox",
+   "com.microsoft.edgemac"
+  ]
+ },
+ "strip": [
+  {
+   "id": "back",
+   "label": "Back",
+   "icon": "arrow-left",
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "cmd",
+     "["
+    ]
+   }
+  },
+  {
+   "id": "fwd",
+   "label": "Forward",
+   "icon": "arrow-right",
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "cmd",
+     "]"
+    ]
+   }
+  },
+  {
+   "id": "addr",
+   "label": "Address",
+   "icon": "search",
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "cmd",
+     "l"
+    ]
+   }
+  },
+  {
+   "id": "newtab",
+   "label": "New tab",
+   "icon": "plus",
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "cmd",
+     "t"
+    ]
+   }
+  },
+  {
+   "id": "reload",
+   "label": "Reload",
+   "icon": "rotate-cw",
+   "action": {
+    "type": "shortcut",
+    "keys": [
+     "cmd",
+     "r"
+    ]
+   }
+  }
+ ],
+ "deck": {
+  "cols": 3,
+  "rows": 3,
+  "items": [
+   {
+    "id": "prevtab",
+    "label": "Prev tab",
+    "icon": "chevron-left",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "shift",
+      "["
+     ]
+    }
+   },
+   {
+    "id": "nexttab",
+    "label": "Next tab",
+    "icon": "chevron-right",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "shift",
+      "]"
+     ]
+    }
+   },
+   {
+    "id": "close",
+    "label": "Close tab",
+    "icon": "x",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "w"
+     ]
+    }
+   },
+   {
+    "id": "reopen",
+    "label": "Reopen",
+    "icon": "history",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "shift",
+      "t"
+     ]
+    }
+   },
+   {
+    "id": "find",
+    "label": "Find in page",
+    "icon": "search",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "f"
+     ]
+    }
+   },
+   {
+    "id": "top",
+    "label": "To top",
+    "icon": "arrow-up-to-line",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "up"
+     ]
+    }
+   },
+   {
+    "id": "zin",
+    "label": "Zoom in",
+    "icon": "zoom-in",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "="
+     ]
+    }
+   },
+   {
+    "id": "zout",
+    "label": "Zoom out",
+    "icon": "zoom-out",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "-"
+     ]
+    }
+   },
+   {
+    "id": "zreset",
+    "label": "Actual size",
+    "icon": "scan",
+    "action": {
+     "type": "shortcut",
+     "keys": [
+      "cmd",
+      "0"
+     ]
+    }
+   }
+  ]
+ }
+}
