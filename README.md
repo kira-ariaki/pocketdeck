@@ -1,5 +1,11 @@
 # PocketDeck
 
+[![Tested on macOS 26 and 27](https://img.shields.io/badge/macOS-26%20%7C%2027-black?logo=apple)](#build)
+[![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)](#build)
+[![Languages: English, Simplified Chinese](https://img.shields.io/badge/languages-English%20%7C%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-blue)](#languages)
+[![License: BSD-2-Clause-Patent](https://img.shields.io/badge/license-BSD--2--Clause--Patent-green)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/kira-ariaki/pocketdeck)](https://github.com/kira-ariaki/pocketdeck/commits/main)
+
 Turns a touch screen into a control surface for a Mac: trackpad, keyboard, shortcut strip, panels that follow the front app, launcher and hardware monitor. The interface is in English by default; Simplified Chinese can be chosen in Settings.
 
 | Part | Directory | State |
